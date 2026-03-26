@@ -1,0 +1,62 @@
+{"books":[
+    {
+        "id":1,
+        "name":"El monje que vendió su Ferrari",
+        "author":"Robin Sharma",
+        "year":1999
+    },
+    {
+        "id":2,
+        "name":"Hábitos Atómicos",
+        "author":"James Clear",
+        "year":2018
+    },
+    {
+        "id":3,
+        "name":"Padre Rico, Padre Pobre",
+        "author":"Robert Kiyosaki",
+        "year":1997
+    },
+    {
+        "id":4,
+        "name":"La magia del orden",
+        "author":"Marie Kondo",
+        "year":2010
+    },
+    {
+        "id":5,
+        "name":"El poder del ahora",
+        "author":"Eckhart Tolle",
+        "year":1997
+    },
+    {
+        "id":6,
+        "name":"Piense y hágase rico",
+        "author":"Napoleon Hill",
+        "year":1937
+    },
+    {
+        "id":7,
+        "name":"Los 7 hábitos de la gente altamente efectiva",
+        "author":"Stephen Covey",
+        "year":1989
+    },
+    {
+        "id":8,
+        "name":"Cómo ganar amigos e influir sobre las personas",
+        "author":"Dale Carnegie",
+        "year":1936
+    },
+    {
+        "id":9,
+        "name":"Focus",
+        "author":"Daniel Goleman",
+        "year":2013
+    },
+    {
+        "id":10,
+        "name":"El club de las 5 de la mañana",
+        "author":"Robin Sharma",
+        "year":2018
+    }
+]}

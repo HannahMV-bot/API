@@ -1,0 +1,21 @@
+GET http://localhost:3000/books HTTP/1.1
+###
+GET http://127.0.0.1:3000/books/2 HTTP/1.1
+###
+POST http://localhost:3000/books HTTP/1.1
+Content-Type: application/json
+
+{
+    "title": "El señor de los anillos",
+    "author": "J.R.R. Tolkien",
+    "year": 1954
+}
+###
+PUT http://localhost:3000/books/11 HTTP/1.1
+Content-Type: application/json
+
+{
+    "year": 1957
+}
+###
+DELETE http://localhost:3000/books/12 HTTP/1.1
