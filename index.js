@@ -37,7 +37,7 @@ app.get("/books/:id", (req, res) => {
     const data = readData();
     const id = parseInt(req.params.id);
     const book = data.books.find((books) => books.id === id);
-    res.json(books);
+    res.json(book);
 });
 
 app.post("/books", (req, res) => {
